@@ -10,10 +10,8 @@ Take a look our [Project Board](https://github.com/Hajeong-Noh/20180505_AWT-proj
 A full specification can be found here: https://goo.gl/X57xar
 
 ### Tutoring sessions
-A couple of tutoring sessions will be provided. Here are the dates:
+A couple of tutoring sessions will be provided. 
 
-Project tutoring
-Dear All,
 
 These are the dates scheduled for the tutoring sessions:
 
