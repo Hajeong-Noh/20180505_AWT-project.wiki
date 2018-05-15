@@ -15,7 +15,10 @@ A couple of tutoring sessions will be provided.
 
 These are the dates scheduled for the tutoring sessions:
 
-Friday 18, May from 09.15 to 12.15 – room V08 
+Friday 18, May from 09.15 to 12.15 – room V08
+
 Monday 28, May from 15.15 to 18.15 – room VS.7A
+
 Monday 4, June from 15.15 to 18.15 – room VS.7A 
+
 Friday 8, June from 09.15 to 12.15 – room V08
