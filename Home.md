@@ -12,6 +12,9 @@ A full specification can be found here: https://goo.gl/X57xar
 ### Tutoring sessions
 A couple of tutoring sessions will be provided. 
 
+### Commit Style Guide
+Follow this rule, you dummkopf
+[Style Guide](http://udacity.github.io/git-styleguide/)
 
 These are the dates scheduled for the tutoring sessions:
 
